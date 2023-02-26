@@ -8,7 +8,6 @@
 
 # Алгоритм
 
-``
                 string num = textBox1.Text;
                 int round = 5;
    
@@ -68,8 +67,6 @@
                     }
                 }
                 textBox2.Text = result;
-``
-
 
 
 # Экранные формы
