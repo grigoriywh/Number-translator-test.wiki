@@ -8,8 +8,8 @@
 
 # Алгоритм
 
-`
- string num = textBox1.Text;
+``
+                string num = textBox1.Text;
                 int round = 5;
    
                 string result = ""; //Результат
@@ -68,7 +68,7 @@
                     }
                 }
                 textBox2.Text = result;
-`
+``
 
 
 
